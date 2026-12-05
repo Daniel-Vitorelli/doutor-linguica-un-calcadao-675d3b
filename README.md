@@ -1,2 +1,3 @@
-# doutor-linguica-un-calcadao-675d3b
-Restaurante brasileiro em Centro, Ribeirão Preto - site oficial
+# Doutor Linguiça (Un. Calçadão)
+
+Site gerado com dados publicos do Google Maps. Layout: Restaurante.
